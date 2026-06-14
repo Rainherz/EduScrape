@@ -1,0 +1,8 @@
+venv/
+*.pyc
+__pycache__/
+data/
+experiments/*.png
+.DS_Store
+.idea/
+.vscode/
